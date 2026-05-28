@@ -1,0 +1,115 @@
+/* h2, h4, h5 {
+  font-weight: 600;
+}
+
+
+.bg-primary:hover,
+.bg-warning:hover,
+.bg-success:hover,
+.bg-danger:hover {
+  opacity: 0.9;
+  transition: 0.3s;
+  transform: scale(1.02);
+} */
+ :root {
+  --accent-color: #FF7F50;
+}
+
+.admin-home {
+  background-color: #121212;
+  color: #F5F5F5;
+}
+
+.text-accent {
+  color: var(--accent-color);
+}
+
+.card-box {
+  background-color: #1E1E1E;
+  padding: 1.5rem;
+  border-radius: 0.75rem;
+  box-shadow: 0 0 12px rgba(0, 0, 0, 0.4);
+}
+
+.nav-card {
+  color: white;
+  padding: 1.5rem;
+  border-radius: 0.75rem;
+  box-shadow: 0 0 10px rgba(255, 255, 255, 0.05);
+  text-align: center;
+  transition: transform 0.3s ease;
+  height: 100%;
+}
+
+.nav-card:hover {
+  transform: translateY(-5px);
+  opacity: 0.95;
+}
+h4,h5{
+    color: #0b2e55;
+}
+.stat-card {
+  background-color: #1E1E1E;
+  padding: 1.5rem;
+  border-radius: 12px;
+  min-height: 130px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  box-shadow: 0 0 12px rgba(0, 0, 0, 0.3);
+  transition: transform 0.3s ease;
+}
+
+.stat-card:hover {
+  transform: translateY(-4px);
+}
+
+.text-accent {
+  color: #FF7F50;
+} 
+/*for welcome home transition*/
+ .fade-in-up {
+  opacity: 0;
+  transform: translateY(20px);
+  animation: fadeInUp 1.5s ease-out forwards;
+}
+
+@keyframes fadeInUp {
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+/*for Dashboard line (below welcome) transition*/
+ .slide-in-left {
+  opacity: 0;
+  transform: translateX(-40px);
+  animation: slideInLeft 2s ease-out forwards;
+  animation-delay: 0.5s; 
+}
+
+@keyframes slideInLeft {
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+} 
+/*----not used-----*/
+ .fade-in-down {
+  opacity: 0;
+  transform: translateY(20px);
+  animation: fadeInDown 2s ease-out forwards;
+   animation-delay: 0.5s;
+}
+
+@keyframes fadeInDown {
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+} 
+
+
+
+
+

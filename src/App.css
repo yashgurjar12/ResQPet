@@ -1,0 +1,17 @@
+#container{
+  width:100% ;
+  height:738px ;
+  /* background-color: #7fb1ef; */
+  
+}
+
+#content{
+  display: flex;
+  height:60%;
+  width:100%;
+  /* background-color: rgb(10, 246, 246); */
+  
+}
+
+
+
